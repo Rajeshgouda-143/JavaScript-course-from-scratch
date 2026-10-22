@@ -136,6 +136,15 @@ for(let hero of myHeros){
     // console.log(hero); 
 }
 
+/*
+When should you use for...of?
+--------------------------------
+- When processing array elements.
+- When reading characters from a string.
+- When iterating over a Set or Map.
+- When you need values directly without manually accessing indexes.   */
+
+
 /* by using for...in loop
 
 Definition
@@ -152,8 +161,6 @@ for (const key in object) {
 }
     
 */
-
-
 
 let myHero = ["flash", "batman", "superman", "spiderman", "saktiman"]
 
@@ -181,6 +188,14 @@ for( let value in user){
 }
 
 // op:- rajesh kumar 30
+
+/*  
+When should you use for...in?
+-------------------------------
+- When we need to inspect an object's property names.
+- When we want to loop through an object's enumerable properties.
+- When we need both an object's property names and their corresponding values.   
+- When we need both index and value from an array or string .*/
 
 
 // break and continue 
