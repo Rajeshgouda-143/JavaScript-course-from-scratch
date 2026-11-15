@@ -131,7 +131,7 @@ Important difference:
 element.textContent = "<b>Hello</b>";
 
 Displays: <b>Hello</b>
-
+    
 But:
 
 element.innerHTML = "<b>Hello</b>";
@@ -404,7 +404,7 @@ DOM stands for Document Object Model. It represents an HTML document as a tree o
 
 /* 1.textContent:-
 -----------------
-it is used to show all the content on the UI, it means hide and unhide data also it will showing. */
+it is used to show all the content on the UI, it means it will shows both hide and unhide data  . */
 
 // example:-
 
@@ -501,7 +501,7 @@ const myH1 = document.querySelectorAll("h1")
 
 myH1[0].style.color = "black"
 
-/* this code also raised error because we used there querySelectorAll() so when ever we want to access anything or styling anything you have to make sure about index , look at the code there has only one "h1" tag also you have to provide the index , otherwise it will be raised error. */
+/* this code also raised error because we used there querySelectorAll() so when ever we want to access anything or styling anything  we have to make sure about index , look at the code there has only one "h1" tag also you have to provide the index , otherwise it will be raised error. */
 
 
 // here we can access the NodeList items by using forEach() , because its already present in it.
@@ -602,7 +602,7 @@ getElementsByClassName() is a DOM method that returns all HTML elements having t
 const items = document.getElementsByClassName("list-item")
 console.log(items)
 
-/*it returns a HTMLCollection , it looks like an array but it doesn't , in the querySelectorAll() ther forEach present but here not , so to access the elements we have to convert it into an Array. below example... */
+/*it returns a HTMLCollection , it looks like an array but it doesn't , in the querySelectorAll() their forEach present but here not , so to access the elements we have to convert it into an Array. below example... */
 
 // example:-
 
@@ -625,3 +625,6 @@ itemList.forEach((ele) => {
 console.log(items[0].style.color = "green")
 console.log(items[1].style.color = "red")
 console.log(items[2].style.color = "blue")
+
+
+
