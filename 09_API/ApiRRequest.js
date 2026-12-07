@@ -373,15 +373,16 @@ The HTTP status code is available through:
 xhr.status
 
 Common statuses:
-
+---------------------
 Status	Meaning
-200	OK
-201	Created
-400	Bad Request
-401	Unauthorized
-403	Forbidden
-404	Not Found
-500	Server Error
+------  -------
+200	    OK
+201	    Created
+400	    Bad Request
+401	    Unauthorized
+403	    Forbidden
+404	    Not Found
+500	    Server Error
 
 Example:
 
@@ -550,12 +551,14 @@ XHR has a readyState property.
 
 There are 5 states:
 
-Value	Meaning
-0	UNSENT
-1	OPENED
-2	HEADERS_RECEIVED
-3	LOADING
-4	DONE
+   Value	Meaning
+   -----    --------
+    0	    UNSENT
+    1	    OPENED
+    2	    HEADERS_RECEIVED
+    3	    LOADING
+    4	    DONE
+
 Easy memory
 0 → not started
 1 → opened
@@ -703,32 +706,23 @@ timeout
 abort
 progress
 readystatechange
-load
 
-Request completed.
 
-error
+1. load:- Request completed.
 
-Network error occurred.
+2. error:- Network error occurred.
 
-timeout
+3. timeout:- Request exceeded the configured timeout.
 
-Request exceeded the configured timeout.
+4. abort:- Request was cancelled.
 
-abort
+5. progress:- Can be used to monitor progress for certain transfers.
 
-Request was cancelled.
+6. readystatechange:- readyState changed.
 
-progress
-
-Can be used to monitor progress for certain transfers.
-
-readystatechange
-
-readyState changed.
 
 18. XHR is asynchronous
-
+-------------------------
 By default, modern usage is asynchronous.
 
 xhr.open("GET", url, true);
@@ -746,7 +740,7 @@ For your learning, remember:
 Use asynchronous XHR rather than synchronous XHR.
 
 19. XHR vs Fetch
-
+-------------------
 This is probably the most useful comparison for you.
 
 XMLHttpRequest
@@ -776,17 +770,22 @@ async function getData() {
 
     console.log(data);
 }
-Comparison
-XHR	Fetch
-Older API	Modern API
-Event/callback based	Promise based
-More complicated syntax	Cleaner syntax
-responseText	response.json()
-onload, onerror	.then(), .catch()
-Can track progress conveniently for some operations	Different APIs/patterns for progress
-Still supported	Preferred for most new code
-20. AJAX vs XMLHttpRequest
 
+
+Comparison
+                    XHR	                                                        Fetch
+        -----------------------------                                ------------------------------
+                Older API	                                                  Modern API
+            Event/callback based	                                        Promise based
+            More complicated syntax	                                        Cleaner syntax
+                responseText	                                            response.json()
+               onload, onerror	                                            .then(), .catch()
+        Can track progress conveniently for some operations	        Different APIs/patterns for progress
+        Still supported	                                                Preferred for most new code
+
+
+20. AJAX vs XMLHttpRequest
+----------------------------
 Don't confuse these.
 
 AJAX is a technique/pattern for communicating with a server asynchronously and updating a webpage without a full page reload.
